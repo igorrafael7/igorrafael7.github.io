@@ -105,3 +105,22 @@ footer { flex-wrap: wrap; }
   nav a { font-size: .85rem; }
   header { flex-wrap: wrap; }
 }
+
+.projeto-web {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 2rem;
+}
+.projeto-web img {
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  object-position: top;
+  border: 1px solid var(--line);
+  border-radius: .65rem;
+  padding: 0;
+}
+@media (max-width: 720px) {
+  .projeto-web { grid-template-columns: 1fr; gap: 1.25rem; }
+}
