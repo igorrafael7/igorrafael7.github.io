@@ -1,34 +1,65 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portifólio</title>
-
-    <link href="css/style.css" rel="stylesheet">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfólio de Igor Rafael, estudante de Ciência da Computação e estagiário no Grupo IV2. Projetos em Flutter, Python e estudos em redes.">
+  <title>Igor Rafael | Portfólio de TI</title>
+  <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
-    <header>
-        <nav>
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="#">Sobre Mim</a></li>
-                <li><a href="#">Portifólio</a></li>
-                <li><a href="#">Contato</a></li>
-            </ul>
-        </nav>
-    </header>
-    <main>
-        <section id="Home">
-           <h1>Bem-vindo ao meu Portifólio</h1>
-           <p>Sou estudande de Ciências da Computação</p>
-
-           <img src="./img/profile.png" alt="Imagem do Perfil">
-        </section>
-    </main>
-    <footer>
-        <p>&copy; 2025 - Igor</p>
-    </footer>
-    
+<body id="inicio">
+  <header>
+    <a class="marca" href="#inicio" aria-label="Igor Rafael, início">IR<span>.</span></a>
+    <nav aria-label="Principal">
+      <a href="#projetos">Projetos</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+  <main>
+    <section class="intro" aria-labelledby="nome">
+      <div>
+        <p class="rotulo">Ciência da Computação</p>
+        <h1 id="nome">Igor Rafael<span>.</span></h1>
+        <p>Sou estagiário de desenvolvimento no Grupo IV2. Trabalho com JavaScript e ServiceNow e estudo como aplicações, redes e segurança se conectam.</p>
+        <a class="botao" href="#projetos">Ver projetos <span aria-hidden="true">↓</span></a>
+      </div>
+      <figure>
+        <img src="https://github.com/igorrafael7.png?size=600" width="320" height="320" alt="Igor Rafael">
+        <figcaption>@igorrafael7</figcaption>
+      </figure>
+    </section>
+    <section id="projetos">
+      <h2>Projetos em destaque</h2>
+      <div class="grade">
+        <article>
+          <p class="rotulo">01 / Aplicativo móvel</p>
+          <h3>Prime Diet</h3>
+          <p>Desenvolvi um diário alimentar que soma as calorias das refeições do dia e registra o consumo de água. O app usa SQLite para guardar as refeições e APIs externas para login e chat.</p>
+          <ul><li>Flutter</li><li>Dart</li><li>SQLite</li></ul>
+          <a href="https://github.com/igorrafael7/prime-diet" aria-label="Ver código do Prime Diet no GitHub">Ver código ↗</a>
+        </article>
+        <article>
+          <p class="rotulo">02 / Aplicativo desktop</p>
+          <h3>Leitor de QR Code</h3>
+          <p>Criei uma interface para ler QR Codes pela webcam ou a partir de imagens. O leitor mantém um histórico sem duplicatas e permite copiar o resultado ou abrir um link.</p>
+          <ul><li>Python</li><li>OpenCV</li><li>CustomTkinter</li></ul>
+          <a href="https://github.com/igorrafael7/LeitorQR.py" aria-label="Ver código do leitor de QR Code no GitHub">Ver código ↗</a>
+        </article>
+      </div>
+    </section>
+    <section id="sobre">
+      <h2>Sobre mim</h2>
+      <p>Estudo Ciência da Computação no Centro Universitário Padre Anchieta. No estágio, uso JavaScript para configurar regras de formulários no ServiceNow. Em um projeto de integração REST, testei operações de cadastro, consulta, edição e exclusão de produtos.</p>
+      <p>Também estudo infraestrutura e segurança da informação. Em laboratório, uso máquinas virtuais Linux e o Nmap para identificar serviços de rede e avaliar sua exposição.</p>
+    </section>
+  </main>
+  <footer id="contato">
+    <div>
+      <h2>Contato</h2>
+      <a href="https://github.com/igorrafael7">Meu perfil no GitHub ↗</a>
+    </div>
+    <a href="#inicio">Voltar ao início ↑</a>
+  </footer>
 </body>
 </html>
